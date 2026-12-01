@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Please cite this companion and the manuscript when using the example checks.
+title: "Polynomial-time decisions for pretty good fractional revival: reproducibility companion"
+type: software
+license: Apache-2.0
+version: 1.0.0
+date-released: 2026-12-01
+repository-code: "https://github.com/Concretizzare/pgfr-adjacency"
+authors:
+  - family-names: Colleluori
+    given-names: Davide
+    affiliation: Independent researcher
+    orcid: "https://orcid.org/0009-0009-5145-5279"
+keywords:
+  - continuous-time quantum walks
+  - pretty good fractional revival
+  - graph spectra
+  - exact arithmetic
+preferred-citation:
+  type: unpublished
+  title: Polynomial-time decisions for pretty good fractional revival
+  authors:
+    - family-names: Colleluori
+      given-names: Davide
+      affiliation: Independent researcher
+      orcid: "https://orcid.org/0009-0009-5145-5279"
+  year: 2026
+  url: "https://github.com/Concretizzare/pgfr-adjacency/releases/tag/v1.0.0"
